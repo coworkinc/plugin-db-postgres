@@ -5,7 +5,7 @@ PostgreSQL (node-postgres): a [Mailflare](https://github.com/coworkinc/mailflare
 List it in Mailflare's `mailflare.config.json`; the build downloads it:
 
 ```json
-{ "plugins": { "db-postgres": "1.0.0" } }
+{ "plugins": { "db-postgres": "1.0.2" } }
 ```
 
 To work on it, clone this repository into `extensions/plugin-db-postgres` of a Mailflare checkout (a folder with `.git` is never replaced). Tests run from Mailflare's folder with `npm test`.
